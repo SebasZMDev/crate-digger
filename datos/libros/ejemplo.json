@@ -1,0 +1,128 @@
+{
+  "formato": "listas-zm",
+  "version": 1,
+  "incluidas": [
+    "peliculas",
+    "series",
+    "anime",
+    "libros"
+  ],
+  "creado": "2026-11-28",
+  "actualizado": "2026-11-28",
+  "siguienteId": 4,
+  "colecciones": [
+    {
+      "id": "libros",
+      "nombre": "Libros y manga",
+      "singular": "libro",
+      "textoFecha": "Fecha en que lo terminé",
+      "agrupar": "kind",
+      "avance": false,
+      "campos": [
+        {
+          "k": "title",
+          "nombre": "Título",
+          "tipo": "texto"
+        },
+        {
+          "k": "author",
+          "nombre": "Autor",
+          "tipo": "texto"
+        },
+        {
+          "k": "kind",
+          "nombre": "Tipo",
+          "tipo": "texto"
+        },
+        {
+          "k": "genre",
+          "nombre": "Género",
+          "tipo": "texto"
+        },
+        {
+          "k": "pages",
+          "nombre": "Páginas",
+          "tipo": "numero"
+        },
+        {
+          "k": "year",
+          "nombre": "Año",
+          "tipo": "numero"
+        }
+      ],
+      "listas": [
+        {
+          "id": "hecho",
+          "nombre": "Leídos",
+          "ayuda": "Ya los leíste. ✕ = aún no lo leo.",
+          "sube": "",
+          "baja": "despues",
+          "textoSube": "",
+          "textoBaja": "Aún no lo leo",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "despues",
+          "nombre": "Por leer",
+          "ayuda": "Los que quieres leer. ✓ = ya lo leí. ✕ = devolver a sugerencias.",
+          "sube": "hecho",
+          "baja": "propuestas",
+          "textoSube": "Ya lo leí",
+          "textoBaja": "Devolver a sugerencias",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "propuestas",
+          "nombre": "Sugerencias",
+          "ayuda": "Recomendados, sin decidir. ✓ = quiero leerlo.",
+          "sube": "despues",
+          "baja": "",
+          "textoSube": "Quiero leerlo",
+          "textoBaja": "",
+          "marca": "",
+          "base": false
+        }
+      ],
+      "elementos": [
+        {
+          "id": 1,
+          "lista": "hecho",
+          "v": {
+            "title": "Crimen y castigo",
+            "author": "Fiódor Dostoyevski",
+            "kind": "Libro",
+            "genre": "Novela",
+            "pages": 671,
+            "year": 1866
+          }
+        },
+        {
+          "id": 2,
+          "lista": "despues",
+          "v": {
+            "title": "La metamorfosis",
+            "author": "Franz Kafka",
+            "kind": "Libro",
+            "genre": "Novela",
+            "pages": 96,
+            "year": 1915
+          }
+        },
+        {
+          "id": 3,
+          "lista": "propuestas",
+          "v": {
+            "title": "Berserk",
+            "author": "Kentaro Miura",
+            "kind": "Manga",
+            "genre": "Fantasía",
+            "year": 1989
+          }
+        }
+      ]
+    }
+  ],
+  "registro": []
+}

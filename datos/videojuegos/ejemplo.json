@@ -1,0 +1,153 @@
+{
+  "formato": "listas-zm",
+  "version": 1,
+  "incluidas": [
+    "peliculas",
+    "series",
+    "anime",
+    "libros"
+  ],
+  "creado": "2026-11-28",
+  "actualizado": "2026-11-28",
+  "siguienteId": 4,
+  "colecciones": [
+    {
+      "id": "juegos",
+      "nombre": "Juegos",
+      "singular": "juego",
+      "textoFecha": "Fecha en que lo terminé",
+      "agrupar": "genre",
+      "campos": [
+        {
+          "k": "title",
+          "nombre": "Título",
+          "tipo": "texto"
+        },
+        {
+          "k": "studio",
+          "nombre": "Estudio",
+          "tipo": "texto"
+        },
+        {
+          "k": "genre",
+          "nombre": "Género",
+          "tipo": "texto"
+        },
+        {
+          "k": "platform",
+          "nombre": "Plataforma",
+          "tipo": "texto"
+        },
+        {
+          "k": "year",
+          "nombre": "Año",
+          "tipo": "numero"
+        }
+      ],
+      "listas": [
+        {
+          "id": "top",
+          "nombre": "Favoritos",
+          "ayuda": "Los que más te gustaron.",
+          "sube": "",
+          "baja": "hecho",
+          "textoSube": "",
+          "textoBaja": "Sacar de favoritos",
+          "marca": "lo pasé a favoritos",
+          "base": true
+        },
+        {
+          "id": "hecho",
+          "nombre": "Jugados",
+          "ayuda": "Ya los jugaste. ✓ = pasar a favoritos. ✕ = aún no lo juego.",
+          "sube": "top",
+          "baja": "despues",
+          "textoSube": "Pasar a favoritos",
+          "textoBaja": "Aún no lo juego",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "encurso",
+          "nombre": "Jugando",
+          "ayuda": "Los que estás jugando. ✓ = lo terminé. ✕ = dejarlo para después.",
+          "sube": "hecho",
+          "baja": "despues",
+          "textoSube": "Lo terminé",
+          "textoBaja": "Dejarlo para después",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "despues",
+          "nombre": "Jugaré más adelante",
+          "ayuda": "Pendientes. ✓ = empecé a jugarlo. ✕ = descartar.",
+          "sube": "encurso",
+          "baja": "descartados",
+          "textoSube": "Empecé a jugarlo",
+          "textoBaja": "Descartar",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "propuestas",
+          "nombre": "Propuestas",
+          "ayuda": "Sugeridos, sin revisar. ✓ = jugarlo más adelante. ✕ = descartar.",
+          "sube": "despues",
+          "baja": "descartados",
+          "textoSube": "Jugarlo más adelante",
+          "textoBaja": "Descartar",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "descartados",
+          "nombre": "Descartados",
+          "ayuda": "No te interesan. ✓ = recuperar en Jugaré más adelante.",
+          "sube": "despues",
+          "baja": "",
+          "textoSube": "Recuperar",
+          "textoBaja": "",
+          "marca": "",
+          "base": false
+        }
+      ],
+      "elementos": [
+        {
+          "id": 1,
+          "lista": "top",
+          "v": {
+            "title": "Hollow Knight",
+            "studio": "Team Cherry",
+            "genre": "Metroidvania",
+            "platform": "PC",
+            "year": 2017
+          }
+        },
+        {
+          "id": 2,
+          "lista": "encurso",
+          "v": {
+            "title": "Celeste",
+            "studio": "Maddy Makes Games",
+            "genre": "Plataformas",
+            "platform": "PC",
+            "year": 2018
+          }
+        },
+        {
+          "id": 3,
+          "lista": "despues",
+          "v": {
+            "title": "Outer Wilds",
+            "studio": "Mobius Digital",
+            "genre": "Aventura",
+            "platform": "PC",
+            "year": 2019
+          }
+        }
+      ]
+    }
+  ],
+  "registro": []
+}

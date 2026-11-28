@@ -1,0 +1,144 @@
+{
+  "formato": "listas-zm",
+  "version": 1,
+  "incluidas": [
+    "peliculas",
+    "series",
+    "anime",
+    "libros"
+  ],
+  "creado": "2026-11-28",
+  "actualizado": "2026-11-28",
+  "siguienteId": 5,
+  "colecciones": [
+    {
+      "id": "canciones",
+      "nombre": "Canciones",
+      "singular": "canción",
+      "textoFecha": "Fecha en que la escuché",
+      "agrupar": "genre",
+      "campos": [
+        {
+          "k": "title",
+          "nombre": "Título",
+          "tipo": "texto"
+        },
+        {
+          "k": "artist",
+          "nombre": "Artista",
+          "tipo": "texto"
+        },
+        {
+          "k": "album",
+          "nombre": "Álbum",
+          "tipo": "texto"
+        },
+        {
+          "k": "genre",
+          "nombre": "Género",
+          "tipo": "texto"
+        }
+      ],
+      "listas": [
+        {
+          "id": "top",
+          "nombre": "Mi playlist",
+          "ayuda": "Tu playlist. Lo que subas con ✓ desde Las que sí escuché aparece aquí con su fecha.",
+          "sube": "",
+          "baja": "hecho",
+          "textoSube": "",
+          "textoBaja": "La saqué de mi playlist",
+          "marca": "la metí a mi playlist",
+          "base": true
+        },
+        {
+          "id": "hecho",
+          "nombre": "Las que sí escuché",
+          "ayuda": "Ya las escuchaste. ✓ = ya la metí a mi playlist. ✕ = aún no la escucho.",
+          "sube": "top",
+          "baja": "despues",
+          "textoSube": "La metí a mi playlist",
+          "textoBaja": "Aún no la escucho",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "despues",
+          "nombre": "Escucharé más adelante",
+          "ayuda": "Aún no las escuchas. ✓ = ya la escuché. ✕ = descartarla.",
+          "sube": "hecho",
+          "baja": "descartados",
+          "textoSube": "Ya la escuché",
+          "textoBaja": "Descartar",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "propuestas",
+          "nombre": "Propuestas",
+          "ayuda": "Sugeridas, sin revisar. ✓ = la escuché. ✕ = escucharla más adelante.",
+          "sube": "hecho",
+          "baja": "despues",
+          "textoSube": "Ya la escuché",
+          "textoBaja": "Escucharla más adelante",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "descartados",
+          "nombre": "Descartadas",
+          "ayuda": "No te interesan. ✓ = recuperarla en Escucharé más adelante.",
+          "sube": "despues",
+          "baja": "",
+          "textoSube": "Recuperar",
+          "textoBaja": "",
+          "marca": "",
+          "base": false
+        }
+      ],
+      "elementos": [
+        {
+          "id": 1,
+          "lista": "top",
+          "v": {
+            "title": "So What",
+            "artist": "Miles Davis",
+            "album": "Kind of Blue",
+            "genre": "Jazz"
+          }
+        },
+        {
+          "id": 2,
+          "lista": "hecho",
+          "v": {
+            "title": "Take Five",
+            "artist": "The Dave Brubeck Quartet",
+            "album": "Time Out",
+            "genre": "Jazz"
+          }
+        },
+        {
+          "id": 3,
+          "lista": "despues",
+          "v": {
+            "title": "Blue in Green",
+            "artist": "Miles Davis",
+            "album": "Kind of Blue",
+            "genre": "Jazz"
+          }
+        },
+        {
+          "id": 4,
+          "lista": "propuestas",
+          "v": {
+            "title": "Feeling Good",
+            "artist": "Nina Simone",
+            "album": "I Put a Spell on You",
+            "genre": "Soul"
+          }
+        }
+      ]
+    }
+  ],
+  "registro": []
+}

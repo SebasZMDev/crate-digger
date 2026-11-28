@@ -1,0 +1,161 @@
+{
+  "formato": "listas-zm",
+  "version": 1,
+  "incluidas": [
+    "peliculas",
+    "series",
+    "anime",
+    "libros"
+  ],
+  "creado": "2026-11-28",
+  "actualizado": "2026-11-28",
+  "siguienteId": 4,
+  "colecciones": [
+    {
+      "id": "anime",
+      "nombre": "Anime",
+      "singular": "anime",
+      "textoFecha": "Fecha en que lo terminé",
+      "agrupar": "genre",
+      "campos": [
+        {
+          "k": "title",
+          "nombre": "Título",
+          "tipo": "texto"
+        },
+        {
+          "k": "studio",
+          "nombre": "Estudio",
+          "tipo": "texto"
+        },
+        {
+          "k": "genre",
+          "nombre": "Género",
+          "tipo": "texto"
+        },
+        {
+          "k": "format",
+          "nombre": "Formato",
+          "tipo": "texto"
+        },
+        {
+          "k": "episodes",
+          "nombre": "Episodios",
+          "tipo": "numero"
+        },
+        {
+          "k": "year",
+          "nombre": "Año",
+          "tipo": "numero"
+        }
+      ],
+      "listas": [
+        {
+          "id": "top",
+          "nombre": "Favoritos",
+          "ayuda": "Los que más te gustaron.",
+          "sube": "",
+          "baja": "hecho",
+          "textoSube": "",
+          "textoBaja": "Sacar de favoritos",
+          "marca": "lo pasé a favoritos",
+          "base": true
+        },
+        {
+          "id": "hecho",
+          "nombre": "Vistos",
+          "ayuda": "Ya los viste. ✓ = pasar a favoritos. ✕ = aún no lo veo.",
+          "sube": "top",
+          "baja": "despues",
+          "textoSube": "Pasar a favoritos",
+          "textoBaja": "Aún no lo veo",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "encurso",
+          "nombre": "Viendo",
+          "ayuda": "Los que estás viendo. ✓ = lo terminé. ✕ = dejarlo para después.",
+          "sube": "hecho",
+          "baja": "despues",
+          "textoSube": "Lo terminé",
+          "textoBaja": "Dejarlo para después",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "despues",
+          "nombre": "Veré más adelante",
+          "ayuda": "Pendientes. ✓ = empecé a verlo. ✕ = descartar.",
+          "sube": "encurso",
+          "baja": "descartados",
+          "textoSube": "Empecé a verlo",
+          "textoBaja": "Descartar",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "propuestas",
+          "nombre": "Propuestas",
+          "ayuda": "Sugeridos, sin revisar. ✓ = verlo más adelante. ✕ = descartar.",
+          "sube": "despues",
+          "baja": "descartados",
+          "textoSube": "Verlo más adelante",
+          "textoBaja": "Descartar",
+          "marca": "",
+          "base": false
+        },
+        {
+          "id": "descartados",
+          "nombre": "Descartados",
+          "ayuda": "No te interesan. ✓ = recuperar en Veré más adelante.",
+          "sube": "despues",
+          "baja": "",
+          "textoSube": "Recuperar",
+          "textoBaja": "",
+          "marca": "",
+          "base": false
+        }
+      ],
+      "elementos": [
+        {
+          "id": 1,
+          "lista": "top",
+          "v": {
+            "title": "Cowboy Bebop",
+            "studio": "Sunrise",
+            "genre": "Ciencia ficción",
+            "format": "TV",
+            "episodes": 26,
+            "year": 1998
+          }
+        },
+        {
+          "id": 2,
+          "lista": "despues",
+          "v": {
+            "title": "Monster",
+            "studio": "Madhouse",
+            "genre": "Suspenso",
+            "format": "TV",
+            "episodes": 74,
+            "year": 2004
+          }
+        },
+        {
+          "id": 3,
+          "lista": "propuestas",
+          "v": {
+            "title": "Mushishi",
+            "studio": "Artland",
+            "genre": "Fantasía",
+            "format": "TV",
+            "episodes": 26,
+            "year": 2005
+          }
+        }
+      ]
+    }
+  ],
+  "registro": []
+}
